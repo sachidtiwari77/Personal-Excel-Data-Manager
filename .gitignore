@@ -1,2 +1,21 @@
+# PRIVATE DATA - never commit
+data/
+sample_data/
+*.xlsx
+*.xls
+*.xlsm
+*.csv
+*.env
+.env*
+secrets.toml
+.streamlit/secrets.toml
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
 # Google App Engine generated folder
 appengine-generated/
